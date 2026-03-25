@@ -1,0 +1,69 @@
+# ── Python ──────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ── Virtual Environment ──────────────────────────────
+venv/
+env/
+.venv/
+ENV/
+
+# ── Environment & Secrets ────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Sensitive Data - NEVER COMMIT ────────────────────
+credentials/
+credentials/*.json
+data/
+data/*.csv
+data/*.json
+backups/
+
+# ── Logs ─────────────────────────────────────────────
+*.log
+debug.log
+logs/
+
+# ── Temp Files ───────────────────────────────────────
+temp_uploads/
+tmp/
+*.tmp
+*.temp
+
+# ── OS Files ─────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── IDE ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Testing ──────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+test_*.py
+*_test.py
+
+# ── Assets (client-specific) ─────────────────────────
+assets/logo.png
+
+# ── Passenger ────────────────────────────────────────
+passenger_wsgi.pyc
